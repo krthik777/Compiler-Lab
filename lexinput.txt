@@ -1,0 +1,10 @@
+#include <stdio.h>
+
+int main(void) {
+    scanf("%d", &chumma);
+    int a = 20;
+    int b = 30;
+    int c = a + b;
+    printf("The sum is: %d\n", c);
+    return 0;
+}

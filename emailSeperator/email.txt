@@ -1,0 +1,4 @@
+john.doe@example.com
+jane_123@domain.co
+wrong@@email.com
+missingdot@domain
